@@ -1,0 +1,61 @@
+{
+  "kind": "singleType",
+  "collectionName": "profilecontents",
+  "info": {
+    "singularName": "profilecontent",
+    "pluralName": "profilecontents",
+    "displayName": "Profilecontent"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "eyebrow": {
+      "type": "string"
+    },
+    "headline": {
+      "type": "string"
+    },
+    "contactTitle": {
+      "type": "string"
+    },
+    "contactDescription": {
+      "type": "text"
+    },
+    "imagePlaceholder": {
+      "type": "string"
+    },
+    "Image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    },
+    "Content": {
+      "type": "dynamiczone",
+      "components": [
+        "text.text",
+        "list.list",
+        "links.link",
+        "profile.attribute",
+        "shared.rich-text"
+      ]
+    },
+    "profileDetailsTitle": {
+      "type": "string"
+    },
+    "profileDetails": {
+      "type": "dynamiczone",
+      "components": [
+        "text.text",
+        "list.list",
+        "links.link",
+        "profile.attribute",
+        "shared.rich-text"
+      ]
+    }
+  }
+}

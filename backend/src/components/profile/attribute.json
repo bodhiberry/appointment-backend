@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_profile_attributes",
+  "info": {
+    "displayName": "Attribute",
+    "icon": "bulletList"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "value": {
+      "type": "string",
+      "required": true
+    },
+    "icon": {
+      "type": "string"
+    }
+  }
+}
